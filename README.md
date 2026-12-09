@@ -229,6 +229,23 @@ pip install -r requirements-dev.txt
 pytest -q
 ```
 
+Offline checks live in `verify.py`. They replay a fixed synthetic tape through
+the paper broker and the backtester. No API key, no network, no real order.
+Commands, example output, and the rules `check` enforces are in
+[VERIFY.md](VERIFY.md).
+
+```bash
+python3 verify.py seed
+python3 verify.py run paper
+python3 verify.py run backtest
+python3 verify.py run regime
+python3 verify.py screenshot portfolio
+python3 verify.py screenshot orders
+python3 verify.py screenshot config
+python3 verify.py screenshot report
+python3 verify.py check
+```
+
 Architecture:
 
 ```

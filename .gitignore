@@ -22,6 +22,7 @@ state/
 *.sqlite3
 logs/
 *.log
+var/
 
 # Test / tooling
 .pytest_cache/

@@ -1,0 +1,173 @@
+{
+  "config": {
+    "adaptive": {
+      "ceiling": "1.25000000",
+      "confidence_trades": 20,
+      "enabled": true,
+      "floor": "0.25000000",
+      "gain": "1.00000000",
+      "min_trades": 5,
+      "reference_return": "0.00500000",
+      "window": 50
+    },
+    "api": {
+      "api_key": "",
+      "api_prefix": "/api/v3/brokerage",
+      "api_secret": "",
+      "base_url": "mock://verify-offline",
+      "jwt_ttl_s": 120,
+      "key_file": "",
+      "max_retries": 4,
+      "rate_limit_per_sec": "8.00000000",
+      "timeout_s": "5.00000000",
+      "ws_url": "mock://verify-offline"
+    },
+    "backtest": {
+      "data_dir": "candles",
+      "end": "",
+      "fee_bps": "60.00000000",
+      "initial_equity": "10000.00000000",
+      "slippage_bps": "5.00000000",
+      "start": ""
+    },
+    "execution": {
+      "cancel_stale_after_s": "90.00000000",
+      "chase_limit_bars": 2,
+      "limit_offset_bps": "2.00000000",
+      "maker_fee_bps": "40.00000000",
+      "max_order_retries": 3,
+      "order_type": "limit",
+      "post_only": false,
+      "slippage_bps": "5.00000000",
+      "taker_fee_bps": "60.00000000",
+      "use_native_stop_orders": false
+    },
+    "logging": {
+      "backup_count": 5,
+      "console": false,
+      "file": "coinbot.log",
+      "json_format": false,
+      "level": "ERROR",
+      "max_bytes": 10485760
+    },
+    "regime": {
+      "adx_period": 14,
+      "adx_strong_threshold": "35.00000000",
+      "adx_trend_threshold": "23.00000000",
+      "atr_period": 14,
+      "bb_period": 20,
+      "bb_std": "2.00000000",
+      "crash_lookback": 12,
+      "crash_return_pct": "-0.07000000",
+      "high_vol_pct": "0.04500000",
+      "hysteresis_bars": 2,
+      "low_vol_pct": "0.01200000",
+      "squeeze_percentile": "0.20000000",
+      "trend_confirm_ema": 200,
+      "trend_fast_ema": 21,
+      "trend_slow_ema": 55,
+      "vol_lookback": 96
+    },
+    "risk": {
+      "atr_stop_multiple": "2.20000000",
+      "atr_trail_multiple": "3.00000000",
+      "breakeven_at_r": "1.00000000",
+      "cooldown_bars_after_breaker": 60,
+      "cooldown_bars_after_loss": 2,
+      "correlation_cap": "0.85000000",
+      "daily_loss_limit_pct": "0.03000000",
+      "halt_on_drawdown": true,
+      "hard_stop_pct": "0.12000000",
+      "max_bars_in_trade": 288,
+      "max_consecutive_losses": 6,
+      "max_drawdown_pct": "0.15000000",
+      "max_gross_exposure_pct": "0.90000000",
+      "max_leverage": "1.00000000",
+      "max_open_positions": 4,
+      "max_position_pct": "0.25000000",
+      "max_same_direction_positions": 3,
+      "max_slippage_bps": "30.00000000",
+      "max_spread_bps": "25.00000000",
+      "min_24h_volume_quote": "1000000.00000000",
+      "min_position_notional": "10.00000000",
+      "risk_per_trade_pct": "0.00750000",
+      "take_profit_r": "2.50000000",
+      "target_annual_vol": "0.60000000",
+      "use_trailing_stop": true,
+      "use_vol_targeting": true,
+      "weekly_loss_limit_pct": "0.07000000"
+    },
+    "storage": {
+      "db_path": "state.sqlite3",
+      "journal_trades": true,
+      "persist_candles": false
+    },
+    "strategy": {
+      "enabled": [
+        "trend_follow",
+        "breakout",
+        "mean_reversion",
+        "range_scalp",
+        "squeeze_break"
+      ],
+      "min_signal_strength": "0.35000000",
+      "params": {},
+      "require_htf_alignment": true,
+      "routing": {
+        "CRASH": {},
+        "RANGING": {
+          "mean_reversion": "1.00000000",
+          "range_scalp": "0.70000000"
+        },
+        "SQUEEZE": {
+          "breakout": "0.50000000",
+          "squeeze_break": "1.00000000"
+        },
+        "TRENDING_DOWN": {
+          "breakout": "0.60000000",
+          "squeeze_break": "0.40000000",
+          "trend_follow": "1.00000000"
+        },
+        "TRENDING_UP": {
+          "breakout": "0.80000000",
+          "squeeze_break": "0.60000000",
+          "trend_follow": "1.00000000"
+        },
+        "UNKNOWN": {},
+        "VOLATILE_CHOP": {
+          "mean_reversion": "0.40000000"
+        }
+      }
+    },
+    "trading": {
+      "allow_shorts": false,
+      "bar_close_offset_s": "3.00000000",
+      "dry_run": true,
+      "granularity": "FIVE_MINUTE",
+      "htf_granularity": "ONE_HOUR",
+      "loop_interval_s": 0,
+      "max_candles": 400,
+      "products": [
+        "BTC-USD"
+      ],
+      "quote_currency": "USD",
+      "warmup_bars": 250
+    }
+  },
+  "page": "config",
+  "safety": {
+    "allow_shorts": false,
+    "base_url": "mock://verify-offline",
+    "credentials_present": false,
+    "dry_run": true,
+    "frozen_time": 1893456000,
+    "live_trading": false,
+    "mode": "verify",
+    "network": false,
+    "products": [
+      "BTC-USD"
+    ]
+  },
+  "source": "seed",
+  "summary": "mode=DRY-RUN (paper) products=BTC-USD tf=FIVE_MINUTE htf=ONE_HOUR risk/trade=0.75% max_dd=15.0% strategies=trend_follow,breakout,mean_reversion,range_scalp,squeeze_break"
+}

@@ -1,0 +1,81 @@
+{
+  "bars": 1850,
+  "ending_equity": "11908.317861563271",
+  "equity_curve_sha256": "a82c5f5050b3a5d3ce427de05f290fd8ad498d75e1b3c0c5c4547d620a7c0e7b",
+  "metrics": {
+    "by_regime": {
+      "RANGING": {
+        "pnl": "102.24443162",
+        "trades": "14.00000000",
+        "win_rate": "0.57142857",
+        "wins": "8.00000000"
+      },
+      "SQUEEZE": {
+        "pnl": "71.00736813",
+        "trades": "1.00000000",
+        "win_rate": "1.00000000",
+        "wins": "1.00000000"
+      },
+      "TRENDING_UP": {
+        "pnl": "2885.84609176",
+        "trades": "47.00000000",
+        "win_rate": "0.85106383",
+        "wins": "40.00000000"
+      }
+    },
+    "by_strategy": {
+      "breakout": {
+        "pnl": "2619.05108019",
+        "trades": "32.00000000",
+        "win_rate": "0.96875000",
+        "wins": "31.00000000"
+      },
+      "range_scalp": {
+        "pnl": "102.24443162",
+        "trades": "14.00000000",
+        "win_rate": "0.57142857",
+        "wins": "8.00000000"
+      },
+      "squeeze_break": {
+        "pnl": "129.99061365",
+        "trades": "1.00000000",
+        "win_rate": "1.00000000",
+        "wins": "1.00000000"
+      },
+      "trend_follow": {
+        "pnl": "207.81176606",
+        "trades": "15.00000000",
+        "win_rate": "0.60000000",
+        "wins": "9.00000000"
+      }
+    },
+    "ending_equity": "11908.317861563271",
+    "expectancy": "49.34028857",
+    "exposure": "0.44000000",
+    "losses": 13,
+    "max_drawdown": "0.02301025",
+    "profit_factor": "14.17751112",
+    "sharpe": "36.73832553",
+    "sortino": "28.59460270",
+    "starting_equity": "10000",
+    "total_fees": "1150.7800299464668252357574",
+    "total_return": "0.19083179",
+    "total_trades": 62,
+    "win_rate": "0.79032258",
+    "wins": 49
+  },
+  "page": "report",
+  "reconciled_equity": "11908.3178615632707140571426",
+  "reconciles": true,
+  "regime_counts": {
+    "CRASH": 4,
+    "RANGING": 399,
+    "SQUEEZE": 82,
+    "TRENDING_DOWN": 21,
+    "TRENDING_UP": 1057,
+    "VOLATILE_CHOP": 287
+  },
+  "source": "backtest",
+  "starting_equity": "10000",
+  "trade_count": 62
+}
