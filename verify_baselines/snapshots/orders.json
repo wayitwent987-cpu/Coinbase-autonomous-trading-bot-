@@ -1,0 +1,1116 @@
+{
+  "fill_count": 123,
+  "fills": [
+    {
+      "fee": "6.2551488242248",
+      "order_id": "paper-00000001",
+      "price": "182.62",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "8.56306651",
+      "ts": 1700082300
+    },
+    {
+      "fee": "6.5767776023404",
+      "order_id": "paper-00000002",
+      "price": "192.01",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "8.56306651",
+      "ts": 1700093400
+    },
+    {
+      "fee": "10.0673036129952",
+      "order_id": "paper-00000003",
+      "price": "194.22",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "12.95863404",
+      "ts": 1700093700
+    },
+    {
+      "fee": "10.436883855816",
+      "order_id": "paper-00000004",
+      "price": "201.35",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "12.95863404",
+      "ts": 1700100000
+    },
+    {
+      "fee": "10.139443419326",
+      "order_id": "paper-00000005",
+      "price": "201.89",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "12.55565335",
+      "ts": 1700100900
+    },
+    {
+      "fee": "10.405623270346",
+      "order_id": "paper-00000006",
+      "price": "207.19",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "12.55565335",
+      "ts": 1700103600
+    },
+    {
+      "fee": "10.185228324226",
+      "order_id": "paper-00000007",
+      "price": "208.55",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "12.20957603",
+      "ts": 1700105400
+    },
+    {
+      "fee": "10.5012121518824",
+      "order_id": "paper-00000008",
+      "price": "215.02",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "12.20957603",
+      "ts": 1700109300
+    },
+    {
+      "fee": "10.2435239989828",
+      "order_id": "paper-00000009",
+      "price": "218.03",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "11.74554419",
+      "ts": 1700112300
+    },
+    {
+      "fee": "10.5385720690356",
+      "order_id": "paper-00000010",
+      "price": "224.31",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "11.74554419",
+      "ts": 1700115600
+    },
+    {
+      "fee": "10.2967011615584",
+      "order_id": "paper-00000011",
+      "price": "228.88",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "11.24683367",
+      "ts": 1700118600
+    },
+    {
+      "fee": "10.5904684570188",
+      "order_id": "paper-00000012",
+      "price": "235.41",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "11.24683367",
+      "ts": 1700120400
+    },
+    {
+      "fee": "10.3492654264912",
+      "order_id": "paper-00000013",
+      "price": "239.03",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "10.82423276",
+      "ts": 1700122800
+    },
+    {
+      "fee": "10.6991046292944",
+      "order_id": "paper-00000014",
+      "price": "247.11",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "10.82423276",
+      "ts": 1700127000
+    },
+    {
+      "fee": "10.4156184213408",
+      "order_id": "paper-00000015",
+      "price": "250.63",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "10.38943704",
+      "ts": 1700128200
+    },
+    {
+      "fee": "10.8577928617632",
+      "order_id": "paper-00000016",
+      "price": "261.27",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "10.38943704",
+      "ts": 1700136900
+    },
+    {
+      "fee": "10.5048446567936",
+      "order_id": "paper-00000017",
+      "price": "263.26",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "9.97573184",
+      "ts": 1700138100
+    },
+    {
+      "fee": "10.8831244081664",
+      "order_id": "paper-00000018",
+      "price": "272.74",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "9.97573184",
+      "ts": 1700144100
+    },
+    {
+      "fee": "10.5779496355848",
+      "order_id": "paper-00000019",
+      "price": "275.87",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "9.58599126",
+      "ts": 1700147400
+    },
+    {
+      "fee": "10.9234287605952",
+      "order_id": "paper-00000020",
+      "price": "284.88",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "9.58599126",
+      "ts": 1700155200
+    },
+    {
+      "fee": "9.6824877840432",
+      "order_id": "paper-00000021",
+      "price": "280.44",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "8.63151457",
+      "ts": 1700156700
+    },
+    {
+      "fee": "14.7043663911143365338189",
+      "order_id": "paper-00000022",
+      "price": "283.927891446795",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "8.63151457",
+      "ts": 1700163900
+    },
+    {
+      "fee": "4.8128637011952",
+      "order_id": "paper-00000023",
+      "price": "285.27",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "4.21781444",
+      "ts": 1700164500
+    },
+    {
+      "fee": "4.786375826512",
+      "order_id": "paper-00000024",
+      "price": "283.7",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "4.21781444",
+      "ts": 1700165700
+    },
+    {
+      "fee": "10.6321850618624",
+      "order_id": "paper-00000025",
+      "price": "277.43",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "9.58096192",
+      "ts": 1700167200
+    },
+    {
+      "fee": "16.1280184664015004500928",
+      "order_id": "paper-00000026",
+      "price": "280.556701944765",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "9.58096192",
+      "ts": 1700167200
+    },
+    {
+      "fee": "6.8592058689252",
+      "order_id": "paper-00000027",
+      "price": "279.93",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "6.12582241",
+      "ts": 1700190600
+    },
+    {
+      "fee": "10.2663335942894637882207",
+      "order_id": "paper-00000028",
+      "price": "279.318511789545",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "6.12582241",
+      "ts": 1700191800
+    },
+    {
+      "fee": "10.0771758712152",
+      "order_id": "paper-00000029",
+      "price": "279.67",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "9.00809514",
+      "ts": 1700192700
+    },
+    {
+      "fee": "15.316256665391138286984",
+      "order_id": "paper-00000030",
+      "price": "283.3794941726",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "9.00809514",
+      "ts": 1700193000
+    },
+    {
+      "fee": "4.831652116656",
+      "order_id": "paper-00000031",
+      "price": "279.9",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "4.31551636",
+      "ts": 1700194200
+    },
+    {
+      "fee": "4.9203791330176",
+      "order_id": "paper-00000032",
+      "price": "285.04",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "4.31551636",
+      "ts": 1700198100
+    },
+    {
+      "fee": "10.6352219090624",
+      "order_id": "paper-00000033",
+      "price": "279.11",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "9.52601296",
+      "ts": 1700215800
+    },
+    {
+      "fee": "16.0956637266452554964832",
+      "order_id": "paper-00000034",
+      "price": "281.60896194157",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "9.52601296",
+      "ts": 1700215800
+    },
+    {
+      "fee": "10.4878605628608",
+      "order_id": "paper-00000035",
+      "price": "278.88",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "9.40176829",
+      "ts": 1700217600
+    },
+    {
+      "fee": "15.8081072813688111500955",
+      "order_id": "paper-00000036",
+      "price": "280.232873819825",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "9.40176829",
+      "ts": 1700221200
+    },
+    {
+      "fee": "4.29889803876",
+      "order_id": "paper-00000037",
+      "price": "288.6",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "3.72392415",
+      "ts": 1700234700
+    },
+    {
+      "fee": "6.291137188247754257631",
+      "order_id": "paper-00000038",
+      "price": "281.56396920919",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "3.72392415",
+      "ts": 1700236200
+    },
+    {
+      "fee": "9.4948339758336",
+      "order_id": "paper-00000039",
+      "price": "279.36",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "8.49695194",
+      "ts": 1700237700
+    },
+    {
+      "fee": "14.1339772003222178374038",
+      "order_id": "paper-00000040",
+      "price": "277.236223454545",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "8.49695194",
+      "ts": 1700238300
+    },
+    {
+      "fee": "8.6942026116936",
+      "order_id": "paper-00000041",
+      "price": "276.66",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "7.85639649",
+      "ts": 1700251200
+    },
+    {
+      "fee": "13.2134063400983544818364",
+      "order_id": "paper-00000042",
+      "price": "280.31100426506",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "7.85639649",
+      "ts": 1700251200
+    },
+    {
+      "fee": "2.6210982698808",
+      "order_id": "paper-00000043",
+      "price": "285.79",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "2.29285338",
+      "ts": 1700260800
+    },
+    {
+      "fee": "3.8563980870075049976958",
+      "order_id": "paper-00000044",
+      "price": "280.320154837485",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "2.29285338",
+      "ts": 1700262600
+    },
+    {
+      "fee": "10.52799076752",
+      "order_id": "paper-00000045",
+      "price": "288.48",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "9.12367475",
+      "ts": 1700272200
+    },
+    {
+      "fee": "10.43456433808",
+      "order_id": "paper-00000046",
+      "price": "285.92",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "9.12367475",
+      "ts": 1700274000
+    },
+    {
+      "fee": "5.926349284892",
+      "order_id": "paper-00000047",
+      "price": "287.93",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "5.1456511",
+      "ts": 1700274600
+    },
+    {
+      "fee": "9.019663662169819373103",
+      "order_id": "paper-00000048",
+      "price": "292.145201416455",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "5.1456511",
+      "ts": 1700284800
+    },
+    {
+      "fee": "2.8236773484248",
+      "order_id": "paper-00000049",
+      "price": "299.54",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "2.35667803",
+      "ts": 1700288700
+    },
+    {
+      "fee": "4.2902601917685777060318",
+      "order_id": "paper-00000050",
+      "price": "303.41156330751",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "2.35667803",
+      "ts": 1700293500
+    },
+    {
+      "fee": "4.183111316912",
+      "order_id": "paper-00000051",
+      "price": "302.2",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "3.46054874",
+      "ts": 1700294400
+    },
+    {
+      "fee": "4.4681221111384",
+      "order_id": "paper-00000052",
+      "price": "322.79",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "3.46054874",
+      "ts": 1700301300
+    },
+    {
+      "fee": "8.9361029833524",
+      "order_id": "paper-00000053",
+      "price": "332.21",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "6.72473961",
+      "ts": 1700303700
+    },
+    {
+      "fee": "13.5103983706594207233414",
+      "order_id": "paper-00000054",
+      "price": "334.84316008729",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "6.72473961",
+      "ts": 1700308200
+    },
+    {
+      "fee": "5.7496829983776",
+      "order_id": "paper-00000055",
+      "price": "336.12",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "4.27651062",
+      "ts": 1700309100
+    },
+    {
+      "fee": "9.1377088363185592868784",
+      "order_id": "paper-00000056",
+      "price": "356.12011942572",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "4.27651062",
+      "ts": 1700326800
+    },
+    {
+      "fee": "5.3693094573248",
+      "order_id": "paper-00000057",
+      "price": "353.96",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "3.79231372",
+      "ts": 1700328000
+    },
+    {
+      "fee": "7.6982306321854046605908",
+      "order_id": "paper-00000058",
+      "price": "338.326028232065",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "3.79231372",
+      "ts": 1700329200
+    },
+    {
+      "fee": "6.21858600441",
+      "order_id": "paper-00000059",
+      "price": "258.57",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "6.01247825",
+      "ts": 1700434800
+    },
+    {
+      "fee": "6.50261547694",
+      "order_id": "paper-00000060",
+      "price": "270.38",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "6.01247825",
+      "ts": 1700442300
+    },
+    {
+      "fee": "10.6066276095592",
+      "order_id": "paper-00000061",
+      "price": "272.59",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "9.72763822",
+      "ts": 1700444100
+    },
+    {
+      "fee": "10.902736916976",
+      "order_id": "paper-00000062",
+      "price": "280.2",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "9.72763822",
+      "ts": 1700447700
+    },
+    {
+      "fee": "10.65948205202",
+      "order_id": "paper-00000063",
+      "price": "284.3",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "9.37344535",
+      "ts": 1700451000
+    },
+    {
+      "fee": "16.5780441860547161139225",
+      "order_id": "paper-00000064",
+      "price": "294.769666987225",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "9.37344535",
+      "ts": 1700456100
+    },
+    {
+      "fee": "10.7480934853292",
+      "order_id": "paper-00000065",
+      "price": "294.91",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "9.11133353",
+      "ts": 1700456400
+    },
+    {
+      "fee": "11.0808393858448",
+      "order_id": "paper-00000066",
+      "price": "304.04",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "9.11133353",
+      "ts": 1700460300
+    },
+    {
+      "fee": "10.79144722768",
+      "order_id": "paper-00000067",
+      "price": "308.56",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "8.7433945",
+      "ts": 1700462100
+    },
+    {
+      "fee": "16.363179458066110595595",
+      "order_id": "paper-00000068",
+      "price": "311.915077873285",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "8.7433945",
+      "ts": 1700464200
+    },
+    {
+      "fee": "10.8116195128832",
+      "order_id": "paper-00000069",
+      "price": "312.07",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "8.66121344",
+      "ts": 1700464500
+    },
+    {
+      "fee": "11.1369346896896",
+      "order_id": "paper-00000070",
+      "price": "321.46",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "8.66121344",
+      "ts": 1700469300
+    },
+    {
+      "fee": "10.8531644474192",
+      "order_id": "paper-00000071",
+      "price": "323.56",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "8.38574333",
+      "ts": 1700469600
+    },
+    {
+      "fee": "11.1158059285148",
+      "order_id": "paper-00000072",
+      "price": "331.39",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "8.38574333",
+      "ts": 1700472600
+    },
+    {
+      "fee": "10.8968700338944",
+      "order_id": "paper-00000073",
+      "price": "342.08",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "7.96368542",
+      "ts": 1700475000
+    },
+    {
+      "fee": "11.2804011237216",
+      "order_id": "paper-00000074",
+      "price": "354.12",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "7.96368542",
+      "ts": 1700482200
+    },
+    {
+      "fee": "10.9706496363072",
+      "order_id": "paper-00000075",
+      "price": "355.92",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "7.70583954",
+      "ts": 1700482500
+    },
+    {
+      "fee": "11.355325146144",
+      "order_id": "paper-00000076",
+      "price": "368.4",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "7.70583954",
+      "ts": 1700493300
+    },
+    {
+      "fee": "11.0443161896288",
+      "order_id": "paper-00000077",
+      "price": "370.96",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "7.44306407",
+      "ts": 1700493900
+    },
+    {
+      "fee": "11.353649932378",
+      "order_id": "paper-00000078",
+      "price": "381.35",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "7.44306407",
+      "ts": 1700496600
+    },
+    {
+      "fee": "11.099445318358",
+      "order_id": "paper-00000079",
+      "price": "384.05",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "7.22526059",
+      "ts": 1700496900
+    },
+    {
+      "fee": "11.4425006911712",
+      "order_id": "paper-00000080",
+      "price": "395.92",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "7.22526059",
+      "ts": 1700502900
+    },
+    {
+      "fee": "11.1626720466804",
+      "order_id": "paper-00000081",
+      "price": "403.11",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "6.92284491",
+      "ts": 1700506200
+    },
+    {
+      "fee": "11.515460223294",
+      "order_id": "paper-00000082",
+      "price": "415.85",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "6.92284491",
+      "ts": 1700514900
+    },
+    {
+      "fee": "11.2279944601968",
+      "order_id": "paper-00000083",
+      "price": "419.77",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "6.68699196",
+      "ts": 1700515500
+    },
+    {
+      "fee": "11.5679611314432",
+      "order_id": "paper-00000084",
+      "price": "432.48",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "6.68699196",
+      "ts": 1700520000
+    },
+    {
+      "fee": "11.290201331928",
+      "order_id": "paper-00000085",
+      "price": "435.65",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "6.47894028",
+      "ts": 1700520900
+    },
+    {
+      "fee": "17.2539754250293806576768",
+      "order_id": "paper-00000086",
+      "price": "443.84767362576",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "6.47894028",
+      "ts": 1700526000
+    },
+    {
+      "fee": "11.3149741301256",
+      "order_id": "paper-00000087",
+      "price": "451.33",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "6.26757258",
+      "ts": 1700528700
+    },
+    {
+      "fee": "11.6616962452512",
+      "order_id": "paper-00000088",
+      "price": "465.16",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "6.26757258",
+      "ts": 1700531400
+    },
+    {
+      "fee": "11.378632742658",
+      "order_id": "paper-00000089",
+      "price": "468.85",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "6.06730977",
+      "ts": 1700532000
+    },
+    {
+      "fee": "11.7222851680308",
+      "order_id": "paper-00000090",
+      "price": "483.01",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "6.06730977",
+      "ts": 1700538300
+    },
+    {
+      "fee": "11.4413694451728",
+      "order_id": "paper-00000091",
+      "price": "486.84",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "5.87532323",
+      "ts": 1700538900
+    },
+    {
+      "fee": "11.8016442656364",
+      "order_id": "paper-00000092",
+      "price": "502.17",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "5.87532323",
+      "ts": 1700543400
+    },
+    {
+      "fee": "9.1658545261444",
+      "order_id": "paper-00000093",
+      "price": "496.97",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "4.61086913",
+      "ts": 1700544600
+    },
+    {
+      "fee": "13.6861429015192696978065",
+      "order_id": "paper-00000094",
+      "price": "494.705824999175",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "4.61086913",
+      "ts": 1700547300
+    },
+    {
+      "fee": "5.157400107466",
+      "order_id": "paper-00000095",
+      "price": "507.23",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "2.54194355",
+      "ts": 1700548200
+    },
+    {
+      "fee": "7.783946393816553172029",
+      "order_id": "paper-00000096",
+      "price": "510.36711612633",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "2.54194355",
+      "ts": 1700551800
+    },
+    {
+      "fee": "3.3401485943316",
+      "order_id": "paper-00000097",
+      "price": "500.19",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "1.66943991",
+      "ts": 1700553000
+    },
+    {
+      "fee": "5.1213113824692177945072",
+      "order_id": "paper-00000098",
+      "price": "511.28039527832",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "1.66943991",
+      "ts": 1700561100
+    },
+    {
+      "fee": "4.67853528064",
+      "order_id": "paper-00000099",
+      "price": "498.5",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "2.34630656",
+      "ts": 1700567100
+    },
+    {
+      "fee": "6.7962857777891622594048",
+      "order_id": "paper-00000100",
+      "price": "482.764833721555",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "2.34630656",
+      "ts": 1700568000
+    },
+    {
+      "fee": "2.179168674668",
+      "order_id": "paper-00000101",
+      "price": "465.55",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "1.17021194",
+      "ts": 1700578500
+    },
+    {
+      "fee": "3.2513370530748314812962",
+      "order_id": "paper-00000102",
+      "price": "463.069543492955",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "1.17021194",
+      "ts": 1700580600
+    },
+    {
+      "fee": "8.256202083296",
+      "order_id": "paper-00000103",
+      "price": "458.11",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "4.5055784",
+      "ts": 1700581500
+    },
+    {
+      "fee": "12.560127324070170373104",
+      "order_id": "paper-00000104",
+      "price": "464.61394479601",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "4.5055784",
+      "ts": 1700581800
+    },
+    {
+      "fee": "1.7925841744776",
+      "order_id": "paper-00000105",
+      "price": "464.22",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "0.96537427",
+      "ts": 1700582700
+    },
+    {
+      "fee": "1.8468382084516",
+      "order_id": "paper-00000106",
+      "price": "478.27",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "0.96537427",
+      "ts": 1700586600
+    },
+    {
+      "fee": "5.1178513760088",
+      "order_id": "paper-00000107",
+      "price": "454.74",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "2.81361403",
+      "ts": 1700592600
+    },
+    {
+      "fee": "5.0334429551088",
+      "order_id": "paper-00000108",
+      "price": "447.24",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "2.81361403",
+      "ts": 1700592900
+    },
+    {
+      "fee": "7.4518013376848",
+      "order_id": "paper-00000109",
+      "price": "442.36",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "4.21138967",
+      "ts": 1700593800
+    },
+    {
+      "fee": "11.1256840727208333453228",
+      "order_id": "paper-00000110",
+      "price": "440.30137890014",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "4.21138967",
+      "ts": 1700595300
+    },
+    {
+      "fee": "1.2276575712016",
+      "order_id": "paper-00000111",
+      "price": "479.78",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "0.63969818",
+      "ts": 1700601600
+    },
+    {
+      "fee": "1.8276299996821678867374",
+      "order_id": "paper-00000112",
+      "price": "476.169871152405",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "0.63969818",
+      "ts": 1700602800
+    },
+    {
+      "fee": "2.5599964466368",
+      "order_id": "paper-00000113",
+      "price": "491.32",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "1.30261156",
+      "ts": 1700606100
+    },
+    {
+      "fee": "3.84368802478180226964",
+      "order_id": "paper-00000114",
+      "price": "491.7925577115",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "1.30261156",
+      "ts": 1700608500
+    },
+    {
+      "fee": "9.3683565121536",
+      "order_id": "paper-00000115",
+      "price": "516.48",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "4.53471408",
+      "ts": 1700627100
+    },
+    {
+      "fee": "14.8324784501115830782512",
+      "order_id": "paper-00000116",
+      "price": "545.145669180815",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "4.53471408",
+      "ts": 1700627700
+    },
+    {
+      "fee": "11.4938402488068",
+      "order_id": "paper-00000117",
+      "price": "545.41",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "5.26844037",
+      "ts": 1700628000
+    },
+    {
+      "fee": "17.5883397080874886937277",
+      "order_id": "paper-00000118",
+      "price": "556.405642937535",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "5.26844037",
+      "ts": 1700628000
+    },
+    {
+      "fee": "10.9628583614112",
+      "order_id": "paper-00000119",
+      "price": "556.68",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "4.92332146",
+      "ts": 1700628300
+    },
+    {
+      "fee": "11.6312484828208",
+      "order_id": "paper-00000120",
+      "price": "590.62",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "4.92332146",
+      "ts": 1700629200
+    },
+    {
+      "fee": "7.87353895126",
+      "order_id": "paper-00000121",
+      "price": "607.3",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "3.24120655",
+      "ts": 1700629500
+    },
+    {
+      "fee": "8.55159936152",
+      "order_id": "paper-00000122",
+      "price": "659.6",
+      "product_id": "BTC-USD",
+      "side": "SELL",
+      "size": "3.24120655",
+      "ts": 1700631000
+    },
+    {
+      "fee": "5.8543826697984",
+      "order_id": "paper-00000123",
+      "price": "674.88",
+      "product_id": "BTC-USD",
+      "side": "BUY",
+      "size": "2.16867542",
+      "ts": 1700631300
+    }
+  ],
+  "open_order_count": 0,
+  "open_orders": [],
+  "page": "orders",
+  "source": "paper"
+}

@@ -1,0 +1,148 @@
+{
+  "bars_classified": 1899,
+  "broker": "none",
+  "counts": {
+    "CRASH": 4,
+    "RANGING": 399,
+    "SQUEEZE": 82,
+    "TRENDING_DOWN": 21,
+    "TRENDING_UP": 1106,
+    "VOLATILE_CHOP": 287
+  },
+  "credentials_used": false,
+  "dry_run": true,
+  "final": {
+    "confidence": "0.99191494",
+    "index": 2099,
+    "regime": "TRENDING_UP",
+    "ts": 1700632500
+  },
+  "flow": "regime",
+  "frozen_time": 1893456000,
+  "live_orders": 0,
+  "network_calls": 0,
+  "product_id": "BTC-USD",
+  "samples": [
+    {
+      "confidence": "0.85123598",
+      "index": 201,
+      "regime": "TRENDING_UP",
+      "ts": 1700063100
+    },
+    {
+      "confidence": "0.75992622",
+      "index": 301,
+      "regime": "TRENDING_UP",
+      "ts": 1700093100
+    },
+    {
+      "confidence": "0.82888877",
+      "index": 401,
+      "regime": "TRENDING_UP",
+      "ts": 1700123100
+    },
+    {
+      "confidence": "0.79231023",
+      "index": 501,
+      "regime": "TRENDING_UP",
+      "ts": 1700153100
+    },
+    {
+      "confidence": "0.29353644",
+      "index": 601,
+      "regime": "RANGING",
+      "ts": 1700183100
+    },
+    {
+      "confidence": "0.77465114",
+      "index": 701,
+      "regime": "RANGING",
+      "ts": 1700213100
+    },
+    {
+      "confidence": "0.22246314",
+      "index": 801,
+      "regime": "RANGING",
+      "ts": 1700243100
+    },
+    {
+      "confidence": "0.83348739",
+      "index": 901,
+      "regime": "TRENDING_UP",
+      "ts": 1700273100
+    },
+    {
+      "confidence": "0.85582597",
+      "index": 1001,
+      "regime": "TRENDING_UP",
+      "ts": 1700303100
+    },
+    {
+      "confidence": "0.00000000",
+      "index": 1101,
+      "regime": "CRASH",
+      "ts": 1700333100
+    },
+    {
+      "confidence": "0.40788738",
+      "index": 1201,
+      "regime": "VOLATILE_CHOP",
+      "ts": 1700363100
+    },
+    {
+      "confidence": "0.52732257",
+      "index": 1301,
+      "regime": "VOLATILE_CHOP",
+      "ts": 1700393100
+    },
+    {
+      "confidence": "0.38771274",
+      "index": 1401,
+      "regime": "VOLATILE_CHOP",
+      "ts": 1700423100
+    },
+    {
+      "confidence": "0.35872845",
+      "index": 1501,
+      "regime": "TRENDING_UP",
+      "ts": 1700453100
+    },
+    {
+      "confidence": "0.90474899",
+      "index": 1601,
+      "regime": "TRENDING_UP",
+      "ts": 1700483100
+    },
+    {
+      "confidence": "0.76398376",
+      "index": 1701,
+      "regime": "TRENDING_UP",
+      "ts": 1700513100
+    },
+    {
+      "confidence": "0.86455775",
+      "index": 1801,
+      "regime": "TRENDING_UP",
+      "ts": 1700543100
+    },
+    {
+      "confidence": "0.04477402",
+      "index": 1901,
+      "regime": "TRENDING_DOWN",
+      "ts": 1700573100
+    },
+    {
+      "confidence": "0.66220901",
+      "index": 2001,
+      "regime": "TRENDING_UP",
+      "ts": 1700603100
+    },
+    {
+      "confidence": "0.99191494",
+      "index": 2099,
+      "regime": "TRENDING_UP",
+      "ts": 1700632500
+    }
+  ],
+  "seed": 158223
+}

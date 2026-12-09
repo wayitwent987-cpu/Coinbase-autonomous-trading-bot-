@@ -1,0 +1,27 @@
+{
+  "cash": "10334.9387287916111350888714",
+  "ending_equity": "11918.6069540225964254888714",
+  "halt_reason": "",
+  "halted": false,
+  "open_positions": [
+    {
+      "bars_held": 5,
+      "entry_price": "674.88",
+      "last_price": "730.24677212",
+      "opened_at": 1700631300,
+      "product_id": "BTC-USD",
+      "regime": "TRENDING_UP",
+      "size": "2.16867542",
+      "stop_price": "685.276444605465722",
+      "strategy": "breakout",
+      "take_profit": "741.0733951959006"
+    }
+  ],
+  "page": "portfolio",
+  "positions_value": "1583.6682252309852904",
+  "product_id": "BTC-USD",
+  "quote_currency": "USD",
+  "source": "paper",
+  "starting_equity": "10000",
+  "trade_count": 61
+}

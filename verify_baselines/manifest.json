@@ -1,0 +1,20 @@
+{
+  "bar_seconds": 300,
+  "bars": 2100,
+  "candle_sha256": "9ab2d2a98f5c447b931e714646719a4259a04df0c149a206d37d9fafb82abdd3",
+  "config_sha256": "cc247a5bd288aced4f612e9c04d0089a447095be457f75f338fc3b64534bf9ce",
+  "dry_run": true,
+  "end_ts": 1700632500,
+  "frozen_time": 1893456000,
+  "granularity": "FIVE_MINUTE",
+  "htf_bars": 175,
+  "htf_granularity": "ONE_HOUR",
+  "htf_sha256": "c62d0461feebf5ed429617dcd6b01cae015c5897538ba4eaf2991f04d85dbdef",
+  "live_trading": false,
+  "mode": "verify",
+  "network": false,
+  "product_id": "BTC-USD",
+  "seed": 158223,
+  "start_ts": 1700002800,
+  "version": 1
+}
